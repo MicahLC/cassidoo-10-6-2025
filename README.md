@@ -10,4 +10,4 @@ This is a minimal Node.js script project. You can run it from the command line.
 
     npm start
 
-You should see a message printed to the console.
+This will print the output of running the `groupChangelogEdits` function on several inputs.
